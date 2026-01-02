@@ -1,0 +1,29 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body{
+font-family: "Manrope", sans-serif;
+
+}
+.typewriter {
+  display: inline-block;              /* REQUIRED for width animation */
+  overflow: hidden;                   /* hide text while typing */
+  white-space: nowrap;                
+  border-right: 3px solid !important; /* cursor */
+  animation: typing 5s steps(30, end) infinite,
+             blinkCursor 1.75s step-end infinite;
+}
+
+@keyframes typing {
+  0% { width: 0 }
+  40% { width: 100% }
+  60% { width: 100% }
+  100% { width: 0 }
+}
+
+@keyframes blinkCursor {
+  0% { border-color: transparent }
+  50% { border-color: #00f }
+  100% { border-color: transparent }
+}
+
+
